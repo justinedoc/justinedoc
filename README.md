@@ -1,19 +1,29 @@
-#  Justin Ifeanyi Onyiriuka
-**Full-Stack Software Engineer**
+## Hi, I'm Justin 👋
 
-I am a full-stack developer from Nigeria with over 5 years of experience building high-performance web applications and backend systems.
+Full-stack engineer and IT student at FUTO, in Owerri, Nigeria. I've been writing code since 2022. I build products people actually use, and I run the servers they live on.
 
-**Contact:** justinifeanyi56@gmail.com
+I lost a full semester of grades to a CGPA web page with no backup, so I built **[Skolah](https://skolah.app)**. It's now live, with students at FUTO using it to track their CGPA and plan their targets.
 
-## What I am working on
-* Building Ventix, an event management and ticketing platform.
-* Developing CGPAI, a tool designed to extract data from academic result documents.
-* Writing backend services in Go, focusing on concurrency patterns with goroutines and channels.
-* Experimenting with custom video compression and image quantization using FFmpeg and OpenCV.
+### What I'm working on
 
-## Technical Stack
-* **Frontend:** Next.js, React, TanStack (Start, Router, Query, Table), Tailwind CSS, Shadcn/UI, Framer Motion
-* **Backend:** Node.js, Hono, Go
-* **Database:** PostgreSQL, MongoDB, Drizzle ORM, Prisma
-* **Infrastructure:** Hetzner, Coolify (Custom VPS deployments)
-* **Tooling & Media:** Biome, Git, Cloudinary, FFmpeg, OpenCV
+- **[Skolah](https://skolah.app)**: a student platform, starting with CGPA tracking and target planning. AI features, credits, and shareable target cards. Next up: a PWA, past questions, and a dashboard for course advisors. Solo founder. *(private repo)*
+- **Lead frontend developer at [Digital Ninja Technologies](https://github.com/Digital-Ninja-Technologies)**, where I build web apps, dashboards, and sites for clients.
+- Getting better at Go, mostly concurrency: goroutines, channels, and the patterns around them.
+
+### Things you can look at
+
+| Project | What it is |
+|---|---|
+| [hono-api-starter](https://github.com/justinedoc/hono-api-starter) | A Hono API starter with OpenAPI docs, auth, and tests ready to go |
+| [viddl](https://github.com/justinedoc/viddl) | A video downloader, written in Go |
+| [Digital Ninja Technologies](https://github.com/Digital-Ninja-Technologies) | Client projects I've led on the frontend |
+
+A lot of my work lives in private repos, so my contribution graph shows only part of it.
+
+### How I build
+
+TypeScript end to end: React, Next.js, and TanStack (Start, Router, Query) on the front; Node and Hono on the back, with Go where speed matters. PostgreSQL with Drizzle. I self-host on Hetzner with Coolify, and I like working with media in FFmpeg and OpenCV.
+
+### Reach me
+
+[justinifeanyi56@gmail.com](mailto:justinifeanyi56@gmail.com) · [LinkedIn](https://www.linkedin.com/in/justin-onyiriuka-a341a02a4) · [skolah.app](https://skolah.app)
